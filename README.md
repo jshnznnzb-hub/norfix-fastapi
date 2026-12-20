@@ -28,7 +28,7 @@ uvicorn main:app --port 8788
 ```python
 from norfix_client import NorfixClient, remote_hwid
 
-client = NorfixClient("https://your-domain", "MyApp", "OWNER_ID", "SECRET", "1.0")
+client = NorfixClient("https://ahanov.net", "MyApp", "OWNER_ID", "SECRET", "1.0")
 client.license_login("NRFX-XXXX-XXXX-XXXX", hwid=remote_hwid("stable-user-id"))
 client.session_check(license_key="NRFX-XXXX-XXXX-XXXX", hwid=...)
 ```
